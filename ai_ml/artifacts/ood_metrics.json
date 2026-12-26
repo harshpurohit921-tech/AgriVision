@@ -1,0 +1,105 @@
+{
+  "method": "MobileNetV3-Small 576-d cosine prototype + energy score + softmax gate",
+  "dataset_id_test_count": 180,
+  "dataset_ood_eval_count": 120,
+  "ood_classes": {
+    "Apple___healthy": 15,
+    "Cherry_(including_sour)___healthy": 15,
+    "Grape___healthy": 15,
+    "Orange___Haunglongbing_(Citrus_greening)": 15,
+    "Peach___healthy": 15,
+    "Soybean___healthy": 15,
+    "Squash___Powdery_mildew": 15,
+    "Strawberry___healthy": 15
+  },
+  "aurocs": {
+    "softmax_max_prob": 0.9417,
+    "energy_score": 0.9324,
+    "cosine_prototype": 0.9004,
+    "top2_margin": 0.9356
+  },
+  "baseline_softmax_080": {
+    "test_id_acceptance": 0.9333,
+    "ood_rejection_rate": 0.675
+  },
+  "calibrated_gate": {
+    "cosine_threshold": 0.7746,
+    "energy_threshold": 5.4729,
+    "confidence_threshold": 0.9,
+    "test_id_acceptance": 0.8889,
+    "ood_rejection_rate": 0.8917,
+    "balanced_score": 0.8904
+  },
+  "id_val_distribution": {
+    "cosine_mean": 0.8732,
+    "cosine_p10": 0.7981,
+    "energy_mean": 11.803,
+    "energy_p05": 5.8825
+  },
+  "per_ood_class": {
+    "Apple___healthy": {
+      "total": 15,
+      "rejected": 12,
+      "rejection_rate": 0.8,
+      "mean_max_cosine": 0.7421,
+      "mean_max_prob": 0.6768,
+      "mean_energy": 4.7281
+    },
+    "Cherry_(including_sour)___healthy": {
+      "total": 15,
+      "rejected": 10,
+      "rejection_rate": 0.6667,
+      "mean_max_cosine": 0.824,
+      "mean_max_prob": 0.7863,
+      "mean_energy": 7.4245
+    },
+    "Grape___healthy": {
+      "total": 15,
+      "rejected": 15,
+      "rejection_rate": 1.0,
+      "mean_max_cosine": 0.731,
+      "mean_max_prob": 0.6494,
+      "mean_energy": 5.3725
+    },
+    "Orange___Haunglongbing_(Citrus_greening)": {
+      "total": 15,
+      "rejected": 15,
+      "rejection_rate": 1.0,
+      "mean_max_cosine": 0.7008,
+      "mean_max_prob": 0.7357,
+      "mean_energy": 4.6547
+    },
+    "Peach___healthy": {
+      "total": 15,
+      "rejected": 15,
+      "rejection_rate": 1.0,
+      "mean_max_cosine": 0.6222,
+      "mean_max_prob": 0.7063,
+      "mean_energy": 4.0135
+    },
+    "Soybean___healthy": {
+      "total": 15,
+      "rejected": 10,
+      "rejection_rate": 0.6667,
+      "mean_max_cosine": 0.8175,
+      "mean_max_prob": 0.7885,
+      "mean_energy": 8.3204
+    },
+    "Squash___Powdery_mildew": {
+      "total": 15,
+      "rejected": 15,
+      "rejection_rate": 1.0,
+      "mean_max_cosine": 0.6391,
+      "mean_max_prob": 0.5892,
+      "mean_energy": 3.9222
+    },
+    "Strawberry___healthy": {
+      "total": 15,
+      "rejected": 15,
+      "rejection_rate": 1.0,
+      "mean_max_cosine": 0.7852,
+      "mean_max_prob": 0.6886,
+      "mean_energy": 4.6455
+    }
+  }
+}

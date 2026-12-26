@@ -1,0 +1,11 @@
+{
+  "mask_dataset": {
+    "valid": false,
+    "images_count": 2,
+    "matched_masks": 1,
+    "missing_masks_count": 1,
+    "missing_sample": [
+      "insect_damaged_leaf_001.png"
+    ]
+  }
+}

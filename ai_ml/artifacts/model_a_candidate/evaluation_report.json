@@ -1,0 +1,254 @@
+{
+  "model": "MobileNetV3-Small (binary: 0=healthy, 1=damaged_or_diseased)",
+  "device_trained": "cpu",
+  "manifest": "C:\\Users\\DELL\\Downloads\\AgriVision_Final_Architecture\\AgriVision\\ai_ml\\artifacts\\plantdoc_clean_manifest.csv",
+  "seed": 42,
+  "best_epoch": 5,
+  "test_metrics": {
+    "accuracy": 0.9202,
+    "precision_macro": 0.9147,
+    "recall_macro": 0.912,
+    "f1_macro": 0.9133,
+    "healthy_false_positive_rate": 0.1176,
+    "confusion_matrix_labels": [
+      "healthy",
+      "damaged_or_diseased"
+    ],
+    "confusion_matrix": [
+      [
+        120,
+        16
+      ],
+      [
+        14,
+        226
+      ]
+    ]
+  },
+  "cpu_latency_ms": {
+    "p50": 15.95,
+    "p95": 16.94
+  },
+  "label_verification": {
+    "healthy_classes": [
+      "Apple leaf",
+      "Bell_pepper leaf",
+      "Blueberry leaf",
+      "Cherry leaf",
+      "Peach leaf",
+      "Raspberry leaf",
+      "Soyabean leaf",
+      "Strawberry leaf",
+      "Tomato leaf",
+      "grape leaf"
+    ],
+    "damaged_or_diseased_classes": [
+      "Apple Scab Leaf",
+      "Apple rust leaf",
+      "Bell_pepper leaf spot",
+      "Corn Gray leaf spot",
+      "Corn leaf blight",
+      "Corn rust leaf",
+      "Potato leaf early blight",
+      "Potato leaf late blight",
+      "Squash Powdery mildew leaf",
+      "Tomato Early blight leaf",
+      "Tomato Septoria leaf spot",
+      "Tomato leaf bacterial spot",
+      "Tomato leaf late blight",
+      "Tomato leaf mosaic virus",
+      "Tomato leaf yellow virus",
+      "Tomato mold leaf",
+      "Tomato two spotted spider mites leaf",
+      "grape leaf black rot"
+    ],
+    "mapping_conflicts": {}
+  },
+  "per_class_test": {
+    "Apple Scab Leaf": {
+      "count": 17,
+      "binary_label": "damaged",
+      "accuracy": 0.8235
+    },
+    "Apple leaf": {
+      "count": 15,
+      "binary_label": "healthy",
+      "accuracy": 1.0
+    },
+    "Apple rust leaf": {
+      "count": 12,
+      "binary_label": "damaged",
+      "accuracy": 0.9167
+    },
+    "Bell_pepper leaf": {
+      "count": 16,
+      "binary_label": "healthy",
+      "accuracy": 0.5625
+    },
+    "Bell_pepper leaf spot": {
+      "count": 12,
+      "binary_label": "damaged",
+      "accuracy": 0.9167
+    },
+    "Blueberry leaf": {
+      "count": 24,
+      "binary_label": "healthy",
+      "accuracy": 1.0
+    },
+    "Cherry leaf": {
+      "count": 6,
+      "binary_label": "healthy",
+      "accuracy": 0.8333
+    },
+    "Corn Gray leaf spot": {
+      "count": 10,
+      "binary_label": "damaged",
+      "accuracy": 1.0
+    },
+    "Corn leaf blight": {
+      "count": 30,
+      "binary_label": "damaged",
+      "accuracy": 1.0
+    },
+    "Corn rust leaf": {
+      "count": 12,
+      "binary_label": "damaged",
+      "accuracy": 1.0
+    },
+    "Peach leaf": {
+      "count": 23,
+      "binary_label": "healthy",
+      "accuracy": 0.8261
+    },
+    "Potato leaf early blight": {
+      "count": 17,
+      "binary_label": "damaged",
+      "accuracy": 0.9412
+    },
+    "Potato leaf late blight": {
+      "count": 11,
+      "binary_label": "damaged",
+      "accuracy": 0.8182
+    },
+    "Raspberry leaf": {
+      "count": 15,
+      "binary_label": "healthy",
+      "accuracy": 0.9333
+    },
+    "Soyabean leaf": {
+      "count": 7,
+      "binary_label": "healthy",
+      "accuracy": 0.8571
+    },
+    "Squash Powdery mildew leaf": {
+      "count": 15,
+      "binary_label": "damaged",
+      "accuracy": 1.0
+    },
+    "Strawberry leaf": {
+      "count": 11,
+      "binary_label": "healthy",
+      "accuracy": 1.0
+    },
+    "Tomato Early blight leaf": {
+      "count": 9,
+      "binary_label": "damaged",
+      "accuracy": 1.0
+    },
+    "Tomato Septoria leaf spot": {
+      "count": 19,
+      "binary_label": "damaged",
+      "accuracy": 1.0
+    },
+    "Tomato leaf": {
+      "count": 5,
+      "binary_label": "healthy",
+      "accuracy": 0.8
+    },
+    "Tomato leaf bacterial spot": {
+      "count": 17,
+      "binary_label": "damaged",
+      "accuracy": 1.0
+    },
+    "Tomato leaf late blight": {
+      "count": 16,
+      "binary_label": "damaged",
+      "accuracy": 0.9375
+    },
+    "Tomato leaf mosaic virus": {
+      "count": 9,
+      "binary_label": "damaged",
+      "accuracy": 1.0
+    },
+    "Tomato leaf yellow virus": {
+      "count": 11,
+      "binary_label": "damaged",
+      "accuracy": 0.8182
+    },
+    "Tomato mold leaf": {
+      "count": 10,
+      "binary_label": "damaged",
+      "accuracy": 0.9
+    },
+    "grape leaf": {
+      "count": 14,
+      "binary_label": "healthy",
+      "accuracy": 0.9286
+    },
+    "grape leaf black rot": {
+      "count": 13,
+      "binary_label": "damaged",
+      "accuracy": 0.8462
+    }
+  },
+  "failure_images_eval": [
+    {
+      "file": "0_original_oriented_uri.png",
+      "prob_healthy": 0.9349,
+      "prob_damaged_or_diseased": 0.0651,
+      "predicted": "healthy"
+    },
+    {
+      "file": "1_original_oriented_uri.png",
+      "prob_healthy": 0.0491,
+      "prob_damaged_or_diseased": 0.9509,
+      "predicted": "damaged_or_diseased"
+    },
+    {
+      "file": "2_original_oriented_uri.png",
+      "prob_healthy": 0.4954,
+      "prob_damaged_or_diseased": 0.5046,
+      "predicted": "damaged_or_diseased"
+    },
+    {
+      "file": "3_original_oriented_uri.png",
+      "prob_healthy": 0.9349,
+      "prob_damaged_or_diseased": 0.0651,
+      "predicted": "healthy"
+    },
+    {
+      "file": "4_original_oriented_uri.png",
+      "prob_healthy": 0.0491,
+      "prob_damaged_or_diseased": 0.9509,
+      "predicted": "damaged_or_diseased"
+    },
+    {
+      "file": "5_original_oriented_uri.png",
+      "prob_healthy": 0.4954,
+      "prob_damaged_or_diseased": 0.5046,
+      "predicted": "damaged_or_diseased"
+    },
+    {
+      "file": "6_original_oriented_uri.png",
+      "prob_healthy": 0.9349,
+      "prob_damaged_or_diseased": 0.0651,
+      "predicted": "healthy"
+    },
+    {
+      "file": "7_original_oriented_uri.png",
+      "prob_healthy": 0.9349,
+      "prob_damaged_or_diseased": 0.0651,
+      "predicted": "healthy"
+    }
+  ]
+}

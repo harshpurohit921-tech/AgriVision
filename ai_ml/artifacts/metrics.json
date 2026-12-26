@@ -1,0 +1,335 @@
+{
+  "model_architecture": "MobileNetV3-Small (ImageNet pretrained, fine-tuned)",
+  "dataset": "PlantVillage (spMohanty/PlantVillage-Dataset)",
+  "num_classes": 12,
+  "classes": [
+    "Corn_(maize)___Common_rust_",
+    "Corn_(maize)___Northern_Leaf_Blight",
+    "Corn_(maize)___healthy",
+    "Pepper,_bell___Bacterial_spot",
+    "Pepper,_bell___healthy",
+    "Potato___Early_blight",
+    "Potato___Late_blight",
+    "Potato___healthy",
+    "Tomato___Early_blight",
+    "Tomato___Late_blight",
+    "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+    "Tomato___healthy"
+  ],
+  "splits": {
+    "train": 840,
+    "val": 180,
+    "test": 180
+  },
+  "training": {
+    "device": "cpu",
+    "epochs": 6,
+    "batch_size": 32,
+    "learning_rate": 0.001,
+    "duration_seconds": 178.8,
+    "seed": 42,
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 0.9299,
+        "train_accuracy": 0.7131,
+        "val_accuracy": 0.6889
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.1508,
+        "train_accuracy": 0.9464,
+        "val_accuracy": 0.7556
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.1301,
+        "train_accuracy": 0.9536,
+        "val_accuracy": 0.9056
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.0794,
+        "train_accuracy": 0.9726,
+        "val_accuracy": 0.95
+      },
+      {
+        "epoch": 5,
+        "train_loss": 0.0417,
+        "train_accuracy": 0.9893,
+        "val_accuracy": 0.9722
+      },
+      {
+        "epoch": 6,
+        "train_loss": 0.0299,
+        "train_accuracy": 0.9917,
+        "val_accuracy": 0.9722
+      }
+    ]
+  },
+  "test_metrics": {
+    "accuracy": 0.9722,
+    "precision_macro": 0.9726,
+    "recall_macro": 0.9722,
+    "f1_macro": 0.9722,
+    "precision_weighted": 0.9726,
+    "recall_weighted": 0.9722,
+    "f1_weighted": 0.9722
+  },
+  "confusion_matrix": [
+    [
+      15,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      15,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      15,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      14,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      14,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      15,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      15,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      15,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      13,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      14,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      15,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      15
+    ]
+  ],
+  "per_class_metrics": {
+    "Corn_(maize)___Common_rust_": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "support": 15
+    },
+    "Corn_(maize)___Northern_Leaf_Blight": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "support": 15
+    },
+    "Corn_(maize)___healthy": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "support": 15
+    },
+    "Pepper,_bell___Bacterial_spot": {
+      "precision": 1.0,
+      "recall": 0.9333,
+      "f1_score": 0.9655,
+      "support": 15
+    },
+    "Pepper,_bell___healthy": {
+      "precision": 0.9333,
+      "recall": 0.9333,
+      "f1_score": 0.9333,
+      "support": 15
+    },
+    "Potato___Early_blight": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "support": 15
+    },
+    "Potato___Late_blight": {
+      "precision": 0.9375,
+      "recall": 1.0,
+      "f1_score": 0.9677,
+      "support": 15
+    },
+    "Potato___healthy": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "support": 15
+    },
+    "Tomato___Early_blight": {
+      "precision": 0.8667,
+      "recall": 0.8667,
+      "f1_score": 0.8667,
+      "support": 15
+    },
+    "Tomato___Late_blight": {
+      "precision": 0.9333,
+      "recall": 0.9333,
+      "f1_score": 0.9333,
+      "support": 15
+    },
+    "Tomato___Tomato_Yellow_Leaf_Curl_Virus": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "support": 15
+    },
+    "Tomato___healthy": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "support": 15
+    }
+  },
+  "data_leakage_prevention": [
+    "SHA-256 byte-level deduplication performed across all classes before splitting.",
+    "Deterministic stratified 70/15/15 split created prior to data augmentation.",
+    "Random augmentations applied only to the training split.",
+    "Test metrics evaluated once using the best validation checkpoint."
+  ],
+  "limitations": [
+    "Trained on 12 PlantVillage classes (Corn/Maize, Bell Pepper, Potato, Tomato); crops outside these classes (e.g. Wheat, Rice, Cotton) will yield out-of-distribution predictions.",
+    "PlantVillage images feature mostly single leaves on uniform lab backgrounds; field photos with clutter, shadows, or multiple overlapping leaves can reduce real-world accuracy.",
+    "No dedicated pest-species object-detection dataset is included in this checkpoint; pest indicators are reported as visual anomaly screening only.",
+    "Always confirm critical treatment decisions with a qualified local agronomist."
+  ]
+}

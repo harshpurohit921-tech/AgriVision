@@ -1,0 +1,46 @@
+# Environment files (keep private, never commit real secrets)
+.env
+.env.*
+!.env.example
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+backend/.env
+backend/.env.*
+!backend/.env.example
+
+# Dependencies & builds
+.venv/
+venv/
+backend/.venv/
+node_modules/
+frontend/node_modules/
+frontend/dist/
+dist/
+build/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+*.tsbuildinfo
+*.log
+
+# Large downloaded datasets & temporary annotation workspaces (1+ GB)
+ai_ml/data/
+
+# Local runtime uploads, processed outputs, and generated reports
+storage/uploads/*
+storage/processed/*
+storage/reports/*
+!storage/uploads/.gitkeep
+!storage/processed/.gitkeep
+!storage/reports/.gitkeep
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/

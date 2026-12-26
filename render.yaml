@@ -1,0 +1,31 @@
+services:
+  - type: web
+    name: agrivision-api
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    plan: standard # Recommended: 2 GB RAM minimum for FastAPI + PyTorch CPU + OpenCV
+    healthCheckPath: /health
+    envVars:
+      - key: APP_ENV
+        value: production
+      - key: DEBUG
+        value: "false"
+      - key: GEMINI_MODEL
+        value: gemini-3.5-flash-lite
+      - key: AGRIVISION_GROUNDED_SEG
+        value: "true"
+      - key: MAX_UPLOAD_SIZE_MB
+        value: "25"
+      - key: CORS_ORIGINS
+        sync: false
+      - key: DATABASE_URL
+        sync: false
+      - key: SUPABASE_URL
+        sync: false
+      - key: SUPABASE_SERVICE_ROLE_KEY
+        sync: false
+      - key: SUPABASE_ANON_KEY
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false
