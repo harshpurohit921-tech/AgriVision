@@ -170,13 +170,28 @@ npm --prefix AgriVision/frontend run build
 
 ---
 
-## Screenshots & Demo
+## Screenshots
 
-> *Add verified screenshots or a demo GIF before publishing publicly:*
-> - `docs/screenshots/login.png` — Login & 13-language selector
-> - `docs/screenshots/home-dashboard.png` — Home Dashboard & crop health summary
-> - `docs/screenshots/scan-analysis.png` — Grounded contour CV overlay viewer
-> - `docs/screenshots/insights-ndvi.png` — Sentinel-2 NDVI & Open-Meteo weather
+### 1. Login & Authentication
+![AgriVision Login & Create Account](docs/screenshots/01_login.jpg)
+
+### 2. Home Dashboard
+![AgriVision Home Dashboard](docs/screenshots/02_home.jpg)
+
+### 3. Leaf Scanning (Live Electric-Blue Scanning Beam)
+![AgriVision Leaf Scanning Pipeline](docs/screenshots/03_leaf_scan.jpg)
+
+### 4. Leaf Damage Detection & Pixel-Level Contours
+![AgriVision Leaf Damage Detection](docs/screenshots/04_leaf_damage_detection.jpg)
+
+### 5. Interactive Field Boundary Map (Leaflet GeoJSON)
+![AgriVision Field Boundary Map](docs/screenshots/05_field_boundary_map.jpg)
+
+### 6. Scan Options (Single, Multiple, Live & Video Modes)
+![AgriVision Scan Options](docs/screenshots/06_scan_options.jpg)
+
+### 7. Crop Health Report (Generated PDF)
+![AgriVision Crop Health PDF Report](docs/screenshots/07_crop_health_report.jpg)
 
 ---
 
